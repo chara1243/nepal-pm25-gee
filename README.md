@@ -137,7 +137,7 @@ Exports go to a `GEE_Exports` folder in Google Drive:
 
 If you use this code in your work, please cite:
 
-> Bhattarai, C. (2026). *Nepal PM2.5 Analysis using Google Earth Engine* (Version 1.0.0) [Computer software]. https://github.com/YOUR_USERNAME/nepal-pm25-gee
+> Bhattarai, C. (2026). *Nepal PM2.5 Analysis using Google Earth Engine* (Version 1.0.0) [Computer software].
 
 **BibTeX**
 
@@ -151,7 +151,7 @@ If you use this code in your work, please cite:
 }
 ```
 
-**APA:** Bhattarai, C. (2026). *Nepal PM2.5 Analysis using Google Earth Engine* (Version 1.0.0) [Computer software]. GitHub. https://github.com/YOUR_USERNAME/nepal-pm25-gee
+**APA:** Bhattarai, C. (2026). *Nepal PM2.5 Analysis using Google Earth Engine* (Version 1.0.0) [Computer software]. GitHub. https://github.com/chara1243/nepal-pm25-gee
 
 ## License
 
