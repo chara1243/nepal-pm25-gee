@@ -1,0 +1,34 @@
+cat > .gitignore << 'EOF'
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Exported data from Google Earth Engine (large, reproducible)
+GEE_Exports/
+exports/
+*.tif
+*.tiff
+*.zip
+
+# Local data and notebooks checkpoints
+data/
+.ipynb_checkpoints/
+
+# Python / Node (in case you add helper scripts later)
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Secrets - never commit these
+.env
+*.json.key
+credentials*.json
+service-account*.json
+EOF
